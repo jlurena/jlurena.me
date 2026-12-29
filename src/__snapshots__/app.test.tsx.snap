@@ -1824,18 +1824,6 @@ exports[`<App/> > Re-renders screens when changing tabs > Resume-tab 1`] = `
               class="_experienceRow_c6a955"
             >
               <span>
-                Rochester Institute of Technology, M.S. in Business Analytics and AI
-              </span>
-              <span
-                class="_experienceDates_c6a955"
-              >
-                Expected 2028
-              </span>
-            </div>
-            <div
-              class="_experienceRow_c6a955"
-            >
-              <span>
                 Rochester Institute of Technology, B.S. in Computer Science
               </span>
               <span
@@ -3521,18 +3509,6 @@ exports[`<App/> > whend isplaying only resume > ResumeOnly-mode 1`] = `
       >
         Education
       </h2>
-      <div
-        class="_experienceRow_c6a955"
-      >
-        <span>
-          Rochester Institute of Technology, M.S. in Business Analytics and AI
-        </span>
-        <span
-          class="_experienceDates_c6a955"
-        >
-          Expected 2028
-        </span>
-      </div>
       <div
         class="_experienceRow_c6a955"
       >

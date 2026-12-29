@@ -97,10 +97,6 @@ const Resume: React.FC<ResumeProps> = ({ showPrintButton = false }) => {
       <section className={styles.section}>
         <h2 className={styles.sectionHeader}>Education</h2>
         <div className={styles.experienceRow}>
-          <span>Rochester Institute of Technology, M.S. in Business Analytics and AI</span>
-          <span className={styles.experienceDates}>Expected 2028</span>
-        </div>
-        <div className={styles.experienceRow}>
           <span>Rochester Institute of Technology, B.S. in Computer Science</span>
           <span className={styles.experienceDates}>2018</span>
         </div>
